@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P Deekshita Sri Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>s
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle" style="color: var(--primary)"></i>
+        <span id="toast-msg">Message Sent Successfully</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo gradient-text">P Deekshita Sri</a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Canvas Background -->
+    <section id="home" class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="container hero-content">
+            <span class="hero-subtitle reveal">Welcome to my world</span>
+            <h1 class="hero-title reveal">Creative <span class="gradient-text">Developer</span> & Designer</h1>
+            <p class="hero-desc reveal">I build accessible, pixel-perfect, and performant web experiences with a focus on animation and interaction.</p>
+            <div class="reveal">
+                <a href="#portfolio" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down" style="color: var(--text-muted); font-size: 1.5rem;"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto 60px;">
+                <h2>About Me</h2>
+                <p style="color: var(--text-muted); margin-top: 15px;">Passionate about creating digital magic.</p>
+            </div>
+            
+            <div class="glass" style="padding: 40px; border-radius: var(--radius); display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;" class="reveal">
+                <img src="profile.jpeg" alt="Profile" style="border-radius: var(--radius); width: 100%;">
+                <div>
+                    <h3 style="margin-bottom: 20px; font-size: 2rem;">Who am I?</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 20px;">
+                        I'm a Full Stack Developer with a keen eye for design. I specialize in the JavaScript ecosystem, crafting seamless user interfaces and robust backend systems.
+                    </p>
+                    <div style="display: flex; gap: 30px; margin-top: 30px;">
+                        <div>
+                            <h4 class="gradient-text" style="font-size: 2.5rem;">5+</h4>
+                            <span style="color: var(--text-muted);">Years Exp.</span>
+                        </div>
+                        <div>
+                            <h4 class="gradient-text" style="font-size: 2.5rem;">100+</h4>
+                            <span style="color: var(--text-muted);">Projects</span>
+                        </div>
+                    </div>
+                    <div style="margin-top: 30px;">
+                        <a href="resume.pdf" class="btn btn-outline" download>Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding" style="background: var(--bg-body);">
+        <div class="container">
+            <div class="reveal" style="text-align: center; margin-bottom: 60px;">
+                <h2>My Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <i class="fas fa-code service-icon"></i>
+                    <h3>Web Development</h3>
+                    <p style="color: var(--text-muted); margin-top: 10px;">Building fast, responsive websites using modern frameworks and best practices.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-paint-brush service-icon"></i>
+                    <h3>UI/UX Design</h3>
+                    <p style="color: var(--text-muted); margin-top: 10px;">Creating intuitive and aesthetically pleasing user interfaces.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-mobile-alt service-icon"></i>
+                    <h3>App Development</h3>
+                    <p style="color: var(--text-muted); margin-top: 10px;">Cross-platform mobile application development for iOS and Android.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section with Filtering -->
+    <section id="portfolio" class="section-padding" style="background: var(--bg-card);">
+        <div class="container">
+            <div class="reveal" style="text-align: center; margin-bottom: 50px;">
+                <h2>Portfolio Work</h2>
+            </div>
+            
+            <div class="filter-buttons reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="app">App</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Item 1 -->
+                <div class="portfolio-item reveal" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Personal portfolio website preview" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Personal Portfolio</h3>
+                            <p>Responsive Website</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="portfolio-item reveal" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&q=80" alt="Student dashboard interface design preview" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Student Dashboard UI</h3>
+                            <p>Interface Design</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="portfolio-item reveal" data-category="app">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Task manager mobile app preview" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Task Manager App</h3>
+                            <p>Mobile Application</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="portfolio-item reveal" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="College event website development preview" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>College Event Website</h3>
+                            <p>Web Development</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="portfolio-item reveal" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=800&q=80" alt="Landing page UI design preview" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Landing Page Design</h3>
+                            <p>UI/UX Design</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="portfolio-item reveal" data-category="app">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Weather app JavaScript project preview" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Weather App</h3>
+                            <p>JavaScript Project</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-wrapper reveal">
+                <div>
+                    <h2>Let's Talk</h2>
+                    <p style="color: var(--text-muted); margin: 20px 0;">Have a project in mind? Fill out the form or email me directly.</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-envelope" style="color: var(--primary);"></i>
+                            <span>deekshitasripenta@gmail.com</span>
+                        </div>
+                        <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-map-marker-alt" style="color: var(--primary);"></i>
+                            <span>Vijayawada, Andhra Pradesh</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="padding: 30px 0; text-align: center; border-top: 1px solid var(--border); background: var(--bg-card);">
+        <div class="container">
+            <p style="color: var(--text-muted);">&copy; 2026 P Deekshita Sri. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script src="script.js"></script>
+</body>
+</html>
